@@ -26,6 +26,10 @@ public class UserService {
     }
 
     public Optional<User> findByUsername(String username) {
+        return userRepository.findFirstByUsernameOrderByIdAsc(username);
+    }
+
+    public List<User> findAllByUsername(String username) {
         return userRepository.findByUsername(username);
     }
 
