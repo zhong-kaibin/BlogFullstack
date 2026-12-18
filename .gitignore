@@ -1,0 +1,107 @@
+# ============================================================
+# Node / 前端
+# ============================================================
+node_modules/
+.pnpm-store/
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+.cache/
+.vite/
+.turbo/
+.parcel-cache/
+*.tsbuildinfo
+.eslintcache
+
+# 本项目统一使用 pnpm，忽略其他包管理器生成的锁文件
+package-lock.json
+yarn.lock
+
+# ============================================================
+# Python / 后端
+# ============================================================
+.venv/
+venv/
+env/
+.eggs/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.egg-info/
+pip-wheel-metadata/
+
+# ============================================================
+# Java / Maven
+# ============================================================
+target/
+*.class
+*.war
+*.ear
+!main/.mvn/wrapper/maven-wrapper.jar
+hs_err_pid*.log
+replay_pid*.log
+
+# ============================================================
+# 环境变量 / 密钥
+# ============================================================
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# 前端 Vite 公共配置可以提交（不包含密钥）
+!web/.env
+!web/.env.development
+!web/.env.production
+
+# ============================================================
+# 日志与临时文件
+# ============================================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ============================================================
+# IDE / 编辑器
+# ============================================================
+.idea/
+.vscode/
+.settings/
+.fleet/
+.project
+.classpath
+.factorypath
+.springBeans
+.apt_generated
+*.iml
+*.ipr
+*.iws
+
+# ============================================================
+# 操作系统文件
+# ============================================================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
